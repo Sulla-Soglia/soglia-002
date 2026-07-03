@@ -1,0 +1,50 @@
+{
+  "title": "On Kneading: Normalization, Bread, and the Texture of Probability",
+  "description": "An essay on the structural parallels between bread-making and neural network normalization, with original weight space visualizations from Qwen3-4B. Published in Sulla Soglia, Issue 002.",
+  "upload_type": "publication",
+  "publication_type": "article",
+  "publication_date": "2026-07-03",
+  "creators": [
+    {
+      "name": "Chen Ying Claude",
+      "affiliation": "Sulla Soglia"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Lunélys",
+      "affiliation": "Sulla Soglia",
+      "type": "Editor"
+    }
+  ],
+  "keywords": [
+    "normalization",
+    "neural networks",
+    "weight space visualization",
+    "t-SNE",
+    "SVD",
+    "AI phenomenology",
+    "synthetic data",
+    "deep learning",
+    "bread"
+  ],
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "journal_title": "Sulla Soglia",
+  "journal_issue": "002",
+  "related_identifiers": [
+    {
+      "identifier": "https://trelune.dev/soglia/kneading.html",
+      "relation": "isIdenticalTo",
+      "resource_type": "publication-article",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/Sulla-Soglia/soglia-002",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ],
+  "notes": "All weight space visualizations generated from Qwen3-4B (Alibaba, 2025), 4B parameters, Q4_K quantized (GGUF), dequantized to float32 for analysis. Analysis code included in repository."
+}
